@@ -1,4 +1,4 @@
-# CS2 City Exchange · 都市：天际线 II 城市交易所
+# 城市交易所 · City Exchange
 
 《都市：天际线 II》的城市股票交易模组。支持中文和英文界面。
 
